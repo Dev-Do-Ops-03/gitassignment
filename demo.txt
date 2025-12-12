@@ -1,1 +1,1 @@
-This is folder from master branch
+This is folder from feature branch version 2
